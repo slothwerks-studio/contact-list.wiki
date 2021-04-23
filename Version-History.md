@@ -32,3 +32,9 @@ Implemented localStorage feature.
 - Contacts and newContactId now stored in localStorage
 - Script checks for existing data upon load
 - localStorage data updated when changes are made to contacts
+
+## Version 0.3.1
+__Release date: April 23, 2021__
+
+- Added UUID generator function
+- newContactId integers now replaced with UUID strings
