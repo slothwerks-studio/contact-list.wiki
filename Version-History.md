@@ -38,3 +38,8 @@ __Release date: April 23, 2021__
 
 - Added UUID generator function
 - newContactId integers now replaced with UUID strings
+
+## Version 0.3.2
+__Release date: April 29, 2021__
+
+- Form inputs now have max character constraints
