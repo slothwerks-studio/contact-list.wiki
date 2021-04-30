@@ -43,3 +43,9 @@ __Release date: April 23, 2021__
 __Release date: April 29, 2021__
 
 - Form inputs now have max character constraints
+
+## Version 0.3.3
+__Release date: April 30, 2021__
+
+- Phone number now must follow RegEx pattern (exactly 10 digits, ie 0-9)
+- Added `favicon.ico` to repo
